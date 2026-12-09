@@ -1,3 +1,8 @@
+:root{
+  --yellow: #fcf000,
+--orange: #fc6400,
+    --red: #ff0000
+
 body{
   background: linear-gradient(
     180deg,
