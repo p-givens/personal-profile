@@ -1,4 +1,9 @@
 body{
-  background: #646464;
-  color: #fff;
+  background: linear-gradient(
+    180deg,
+    var(--yellow) 0%,
+    var(--orange) 50%,
+    var(--red) 100%
+    );
+  color: #000000;
 }
