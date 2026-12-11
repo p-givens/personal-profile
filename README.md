@@ -1,6 +1,12 @@
 # Personal Profile
 ---
 
+## Thanks
+---
+Thanks to [Sophie Biltz](https://github.com/sbiltz) for her contributions to this project. I really appreciate your help, and it's thanks to you that I'm even doing this in the first place.
+
+Claude also helped.
+
 ## Projects to include
 ---
 1. Work experience (TA/internship/acting)
