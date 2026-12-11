@@ -63,6 +63,20 @@ body{
   color: var(--text);
 }
 
+body a{
+  /*text-decoration: none;*/
+  color: var(--text);
+  font-weight: 400;
+}
+
+body a::after{
+  color: var(--accent);
+  transition: 0.3s ease;
+}
+
+body a::hover::after {
+  width: 100%;
+}
 /* -------- main ---------- */
 .main{
   text-align: center;
@@ -118,10 +132,10 @@ nav a::after{
   width: 0;
   height: 2px;
   background: var(--accent);
-  transition: 0.3s  ease;
+  transition: 0.3s ease;
 }
 
-nav a::hover::after {
+nav a:hover::after {
   width: 100%;
 }
 
@@ -136,4 +150,9 @@ nav a[aria-current="page"]::after {
   
 
 
+.copyright {
+  font-size: 0.8rem;
+  opacity: 0.5;
+  margin: 0;
+}
 
