@@ -12,6 +12,26 @@
   --dark-blue: #0a1d3d;
 }
 
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(
+    circle farthest-side at 50% 900vh,
+    var(--blue) 0%,
+    var(--blue) 88%,
+    var(--cream) 89%,
+    var(--yellow) 89.2%,
+    var(--orange) 89.5%,
+    var(--blue) 90%,
+    var(--dark-blue) 92%,
+    var(--dark-blue) 95%,
+    var(--black) 100%
+  );
+}
+
 body{
   /*background: linear-gradient(
     180deg,
@@ -27,7 +47,7 @@ body{
     var(--cream) 97%,
     var(--blue) 100%
     );*/
-  background: radial-gradient(
+  /*background: radial-gradient(
     circle farthest-side at 50% 900vh,
     var(--blue) 0%,
     var(--blue) 88%,
@@ -39,7 +59,7 @@ body{
     var(--dark-blue) 95%,
     var(--black) 100%
     );
-  background-attachment: fixed;
+  background-attachment: fixed;*/
   color: var(--text);
 }
 
