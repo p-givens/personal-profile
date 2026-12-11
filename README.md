@@ -14,7 +14,7 @@ Claude also helped.
 3. PDF merger
 4. ASCII art generator
 5. RC plane
-6. LEGOs in a wind tunnel
+6. LEGOs in a wind tunnel (project 1)
 7. Markdown browser renderer
 8. 
 

@@ -17,7 +17,7 @@
 
 html { scroll-behavior: smooth; }
 
-/* Gradient "horizon" background (kept from original) */
+/* Gradient "horizon" background */
 body::before {
   content: "";
   position: fixed;
