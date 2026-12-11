@@ -2,18 +2,45 @@
   --yellow: #fcf000;
   --orange: #fc6400;
   --red: #ff0000;
-  --text-dark: #000000;
-  --accent: #0000cc;
+  --text: #faf7f2;
+  /*--accent: #0000cc;*/
+  /*--accent: #b8e1ff;*/
+  --accent: #3dbdfd;
+  --black: #000000;
+  --cream: #faf7f2;
+  --blue: #3dbdfd;
+  --dark-blue: #0a1d3d;
 }
 
 body{
-  background: linear-gradient(
+  /*background: linear-gradient(
     180deg,
-    var(--yellow) 0%,
+    /*var(--yellow) 0%,
     var(--orange) 50%,
-    var(--red) 100%
+    var(--red) 100%* /
+    var(--black) 0%,
+    var(--black) 30%,
+    var(--dark-blue) 89%,
+    var(--blue) 93%,
+    var(--orange) 95%,
+    var(--yellow) 96%,
+    var(--cream) 97%,
+    var(--blue) 100%
+    );*/
+  background: radial-gradient(
+    circle farthest-side at 50% 900vh,
+    var(--blue) 0%,
+    var(--blue) 88%,
+    var(--cream) 89%,
+    var(--yellow) 89.2%,
+    var(--orange) 89.5%,
+    var(--blue) 90%,
+    var(--dark-blue) 92%,
+    var(--dark-blue) 95%,
+    var(--black) 100%
     );
-  color: #000000;
+  background-attachment: fixed;
+  color: var(--text);
 }
 
 /* -------- main ---------- */
@@ -57,7 +84,7 @@ nav ul {
 
 nav a{
   text-decoration: none;
-  color: var(--text-dark);
+  color: var(--text);
   font-weight: 400;
   /*letter-spacing: */
   position: relative;
