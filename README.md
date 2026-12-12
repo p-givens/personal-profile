@@ -26,6 +26,7 @@ Claude also helped.
 ---
 - Contact links
 - Skills
+- Dates for projects (shows no AI)
 - project 1
     - finish populating
     - skills
