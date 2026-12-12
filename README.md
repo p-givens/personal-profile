@@ -1,6 +1,10 @@
 # Personal Profile
 ---
 
+## Link to the site
+---
+[site](https://p-givens.github.io/personal-profile/)
+
 ## Thanks
 ---
 Thanks to [Sophie Biltz](https://github.com/sbiltz) for her contributions to this project. I really appreciate your help, and it's thanks to you that I'm even doing this in the first place.
@@ -18,6 +22,18 @@ Claude also helped.
 7. Markdown browser renderer
 8. 
 
+## Checklist for things to add
+---
+- Contact links
+- Skills
+- project 1
+    - finish populating
+    - skills
+    - cards under projects and home
+- other projects (order by most recent)
+- education
+- experience (maybe link each job to a project?)
+- about me (home)
+- finish background (stars)
 
 
-[site](https://p-givens.github.io/personal-profile/)
