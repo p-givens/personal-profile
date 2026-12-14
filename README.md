@@ -32,9 +32,11 @@ Claude also helped.
     - skills
     - cards under projects and home
 - other projects (order by most recent)
+- Maybe use JavaScript to have some of my projects show in the Fun page (like Conway's game of life)
 - education
 - experience (maybe link each job to a project?)
 - about me (home)
 - finish background (stars)
+- remove accents from "resume" in buttons
 
 
